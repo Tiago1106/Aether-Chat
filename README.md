@@ -2,6 +2,11 @@
 
 Aplicação de chat com IA construída para portfólio de desenvolvedor. Demonstra integração real com a API da Anthropic, streaming de respostas, histórico persistido e autenticação — com design sofisticado inspirado no Notion.
 
+## Screenshots
+
+![Tela de chat](docs/screenshots/chat-conversa.png)
+![Tela de chat](docs/screenshots/chat-vazio.png)
+
 ## Stack
 
 - **Frontend:** Vite + React + TypeScript + Tailwind CSS v3 + shadcn/ui
